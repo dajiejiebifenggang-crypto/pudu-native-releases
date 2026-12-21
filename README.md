@@ -2,10 +2,10 @@
 
 普渡原生版 **PuduNative** Android 客户端正式发布仓库。本仓库通过 GitHub Releases 提供 APK 安装包、版本说明与文件校验信息。
 
-## 当前版本：v1.1.0
+## 当前版本：v1.3.0
 
-- **APK 直链下载**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/download/v1.1.0/PuduNative-1.1.0-android-arm64.apk
-- **v1.1.0 发布页**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/tag/v1.1.0
+- **APK 直链下载**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/download/v1.3.0/PuduNative-1.3.0-android-arm64.apk
+- **v1.3.0 发布页**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/tag/v1.3.0
 - **最新版本**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/latest
 - **全部版本**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases
 
@@ -14,11 +14,11 @@
 | 项目 | 内容 |
 | --- | --- |
 | 应用名称 | 普渡原生版 PuduNative |
-| 版本号 | 1.1.0 |
+| 版本号 | 1.3.0 |
 | 平台 / 架构 | Android / arm64 |
-| 文件名 | `PuduNative-1.1.0-android-arm64.apk` |
-| 文件大小 | 67,687,603 字节（约 64.6 MB） |
-| SHA-256 | `998340a5376769dff540481048276a8fb2af2872009505c5a18ae1095f30085f` |
+| 文件名 | `PuduNative-1.3.0-android-arm64.apk` |
+| 文件大小 | 67,695,795 字节（约 64.6 MB） |
+| SHA-256 | `7f72b7b71606ac2ec205f92193d52a880457d0018009754c15615b2d0fa15878` |
 
 ## 安装说明
 
@@ -32,6 +32,13 @@
 - 本包适用于 Android arm64 设备，架构不匹配时系统可能提示无法安装。
 - 升级前建议确认重要数据已妥善保存；如提示签名不一致或无法覆盖安装，请先记录提示，不要反复卸载重装。
 - 请只从本仓库 Releases 下载；文件名、大小或 SHA-256 不一致时，请删除文件并重新下载，不要安装来源不明的改包。
+
+## 历史版本（保留不动）
+
+- **v1.1.0 发布页**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/tag/v1.1.0
+- **v1.1.0 APK 直链下载**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/download/v1.1.0/PuduNative-1.1.0-android-arm64.apk
+- v1.1.0 文件大小：67,687,603 字节（约 64.6 MB）
+- v1.1.0 SHA-256：`998340a5376769dff540481048276a8fb2af2872009505c5a18ae1095f30085f`
 
 ## 问题反馈
 
