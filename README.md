@@ -1,2 +1,38 @@
-# pudu-native-releases
-普渡原生版 PuduNative Android 客户端正式发布仓库｜Releases 提供 APK 下载、版本说明与校验信息
+# 普渡原生版 PuduNative
+
+普渡原生版 **PuduNative** Android 客户端正式发布仓库。本仓库通过 GitHub Releases 提供 APK 安装包、版本说明与文件校验信息。
+
+## 当前版本：v1.1.0
+
+- **APK 直链下载**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/download/v1.1.0/PuduNative-1.1.0-android-arm64.apk
+- **v1.1.0 发布页**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/tag/v1.1.0
+- **最新版本**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/latest
+- **全部版本**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases
+
+## 安装包信息
+
+| 项目 | 内容 |
+| --- | --- |
+| 应用名称 | 普渡原生版 PuduNative |
+| 版本号 | 1.1.0 |
+| 平台 / 架构 | Android / arm64 |
+| 文件名 | `PuduNative-1.1.0-android-arm64.apk` |
+| 文件大小 | 67,687,603 字节（约 64.6 MB） |
+| SHA-256 | 以 v1.1.0 发布页 Assets 附件区显示的校验值为准 |
+
+## 安装说明
+
+1. 点击上方 APK 直链下载安装包。
+2. 下载完成后，在浏览器下载列表或文件管理器中打开 APK。
+3. 如系统提示禁止安装未知应用，请按系统引导允许当前浏览器/文件管理器安装应用，再返回继续。
+4. 点击“安装”，完成后打开应用；首次打开时按实际需要处理权限请求。
+
+## 注意事项
+
+- 本包适用于 Android arm64 设备，架构不匹配时系统可能提示无法安装。
+- 升级前建议确认重要数据已妥善保存；如提示签名不一致或无法覆盖安装，请先记录提示，不要反复卸载重装。
+- 请只从本仓库 Releases 下载；文件名、大小或 SHA-256 不一致时，请删除文件并重新下载，不要安装来源不明的改包。
+
+## 问题反馈
+
+请在本仓库 Issues 反馈，并提供应用版本、手机型号、Android 系统版本、复现步骤与截图；请勿公开密码、验证码等敏感信息。
