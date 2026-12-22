@@ -34,3 +34,8 @@
 - 服务器上限仍是上限：实际速度仍受服务器带宽上限限制，不会突破服务器上限。
 - 未真机测：本版尚未经过真机测试。
 - 旧版删只留2.8：旧版本已删除，本仓库只保留 v2.8.0。
+
+## Windows版 v2.8.0
+
+- **Windows 安装包直链下载**：https://github.com/dajiejiebifenggang-crypto/pudu-native-releases/releases/download/v2.8.0/TianLangZui-2.8.0-windows-amd64-setup.exe
+
